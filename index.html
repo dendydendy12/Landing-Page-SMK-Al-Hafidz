@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SMK Al Hafidz Leuwiliang</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+        /* Custom clip-path for the diamond shape behind the image */
+        .clip-path-custom {
+            clip-path: polygon(0 0, 100% 50%, 0 100%);
+            background-color: #0B4ED9;
+        }
+
+        /* Triangle shape for the small blue shape next to the number 2 */
+        .clip-triangle-left {
+            clip-path: polygon(100% 0, 0 50%, 100% 100%);
+        }
+    </style>
+
+</head>
+
+<body class="font-sans antialiased text-gray-800">
+    <!-- Include this script tag or install `@tailwindplus/elements` via npm: -->
+    <!-- <script src="https://cdn.jsdelivr.net/npm/@tailwindplus/elements@1" type="module"></script> -->
+    <!-- Navbar -->
+    <nav class="bg-sky-100 shadow-md fixed w-full z-50">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+
+                <!-- Logo -->
+                <div class="flex-shrink-0">
+                    <img src="assets/logo/logo.png" alt="Your Company" class="h-16 w-auto" />
+                </div>
+
+                <!-- Menu Tengah (Desktop) -->
+                <div class="hidden sm:flex flex-1 justify-center">
+                    <div class="flex space-x-4">
+                        <a href="#" class="rounded-md bg-blue-500 px-3 py-2 text-sm font-medium text-white">Beranda</a>
+                        <a href="#"
+                            class="rounded-md px-3 py-2 text-sm font-medium text-gray-500 hover:text-blue-500">Tentang
+                            Kami</a>
+                        <a href="#"
+                            class="rounded-md px-3 py-2 text-sm font-medium text-gray-500 hover:text-blue-500">Kegiatan</a>
+                            <a href="#"
+                            class="rounded-md px-3 py-2 text-sm font-medium text-gray-500 hover:text-blue-500">Kompetensi Keahlian</a>
+                        <a href="#"
+                            class="rounded-md px-3 py-2 text-sm font-medium text-gray-500 hover:text-blue-500">Hubungi
+                            Kami</a>
+                    </div>
+                </div>
+
+                <!-- Tombol Hamburger (Mobile) -->
+                <div class="sm:hidden">
+                    <button id="menu-toggle"
+                        class="inline-flex items-center justify-center rounded-md p-2 text-gray-600 hover:bg-gray-200 focus:outline-none">
+                        <svg id="icon-open" xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none"
+                            viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                        <svg id="icon-close" xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 hidden" fill="none"
+                            viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M6 18L18 6M6 6l12 12" />
+                        </svg>
+                    </button>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Menu Mobile -->
+        <div id="mobile-menu" class="hidden sm:hidden bg-sky-50 border-t border-gray-200">
+            <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-sky-100">Beranda</a>
+            <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-sky-100">Tentang Kami</a>
+            <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-sky-100">Kegiatan</a>
+            <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-sky-100">Kompetensi Keahlian</a>
+            <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-sky-100">Hubungi Kami</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+
+    <main class="flex flex-col md:flex-row items-center justify-center min-h-screen px-6 md:px-16 lg:px-24">
+        <section class="md:w-1/2 max-w-xl">
+
+            <h1 class="font-extrabold text-blue-900 text-3xl sm:text-4xl md:text-5xl leading-tight mb-4">
+                Selamat datang
+                <br />
+                di Sekolah
+                <span class="inline-block bg-[#D87D4A] rounded-md px-3 py-1 text-white">
+                    Terbaik
+                </span>
+                <br />
+                SMK Al Hafidz Leuwiliang
+            </h1>
+            <p class="text-[11px] sm:text-xs text-gray-500 mb-8 max-w-[320px]">
+                Sekolah Islami yang menjunjung tinggi nilai nilai Islam dan Teknologi
+                <br />
+                Ayo Daftarkan dirimu sekarang
+            </p>
+            <div class="flex items-center gap-6 mb-8">
+                <button
+                    class="bg-blue-600 text-white text-xs sm:text-sm font-semibold rounded-md px-6 py-2 hover:bg-[#003737] transition">
+                    Ayo Mulai!!
+                </button>
+                <div
+                    class="flex items-center gap-2 text-xs sm:text-sm text-[#004D4D] font-medium cursor-pointer select-none">
+                    <div class="w-6 h-6 rounded-full bg-[#D87D4A] flex items-center justify-center">
+                    </div>
+                </div>
+            </div>
+            <span class="text-xs sm:text-sm text-[#004D4D]">
+                500+ Siswa/i Aktif
+            </span>
+            </div>
+        </section>
+        <section class="md:w-1/2 mt-12 md:mt-0 relative flex justify-center">
+            <div class="absolute top-0 left-0 w-48 h-56 rounded-xl bg-[#F7C9B1] opacity-80"
+                style="clip-path: polygon(20% 0%, 80% 0%, 100% 20%, 100% 80%, 80% 100%, 20% 100%, 0% 80%, 0% 20%)">
+            </div>
+            <img alt="" class="relative rounded-xl w-full h-auto object-cover shadow-lg"
+                src="assets/photos/siswi.PNG" />
+
+            <svg class="hidden md:block absolute top-10 right-10 w-20 h-20 stroke-[#004D4D] opacity-20" fill="none"
+                stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 64 64">
+                <circle cx="32" cy="32" r="20" stroke-dasharray="6 6">
+                </circle>
+            </svg>
+            <svg class="hidden md:block absolute top-24 right-0 w-12 h-12 stroke-[#D87D4A] opacity-70" fill="none"
+                stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 64 64">
+                <path d="M10 10c10 10 20 20 30 30">
+                </path>
+                <path d="M40 10c-10 10-20 20-30 30">
+                </path>
+            </svg>
+        </section>
+    </main>
+
+    <section class="relative text-center bg-cover bg-center"
+        style="background-image: linear-gradient(to bottom, rgba(0,0,0,0.5), rgba(0,0,0,0.9)), url('assets/photos/bg.png');">
+
+        <!-- Konten -->
+        <div class="container mx-auto px-4 py-20">
+            <h1 class="text-4xl md:text-5xl font-bold mb-4 text-white">SMK Al Hafidz Leuwiliang</h1>
+            <p class="text-xl mb-6 text-gray-200">
+                Pendidikan berbasis IMTAQ dan IPTEK dengan karakter mandiri, kreatif, dan inovatif
+            </p>
+            <button class="bg-blue-600 text-white px-6 py-3 rounded hover:bg-blue-700">
+                Selengkapnya
+            </button>
+        </div>
+    </section>
+
+
+
+
+
+
+    <div class="relative flex justify-center items-center min-h-screen px-6 md:px-12 lg:px-24">
+        <!-- Blue shapes on left -->
+        <div class="hidden md:block absolute top-0 left-0 h-full w-64">
+            <div class="w-40 h-40 bg-[#0B4ED9] rotate-45 origin-top-left absolute -left-20 -top-20">
+            </div>
+            <div class="w-40 h-40 bg-[#0B4ED9] rotate-45 origin-top-left absolute -left-20 bottom-20">
+            </div>
+            <div class="w-40 h-40 bg-[#0B4ED9] absolute left-36 top-1/2 -translate-y-1/2 clip-path-custom">
+            </div>
+        </div>
+        <div class="max-w-7xl w-full flex flex-col md:flex-row items-center md:items-start gap-10 md:gap-20">
+            <!-- Image -->
+            <div class="flex-shrink-0 w-full max-w-md md:max-w-lg">
+                <img alt="siswa" class="w-full h-auto object-cover rounded-md" height="800" loading="lazy"
+                    src="assets/photos/siswa.PNG" width="600" />
+            </div>
+            <!-- Text content -->
+            <div class="flex flex-col max-w-2xl">
+                <p class="text-[#070708] font-semibold text-xs tracking-widest uppercase mb-3">
+                    TENTANG KAMI
+                </p>
+                <h1 class="font-extrabold text-4xl md:text-5xl leading-tight text-blue-600 mb-6">
+                    Berkarakter Islami, Mandiri, Kreatif dan Inovatif
+                </h1>
+
+                <p class="text-[#4B5563] text-sm md:text-base leading-relaxed mb-12 max-w-xl">
+                    Pendidikan berbasis IMTAQ dan IPTEK dengan berbagai program sekolah sehingga diharapkan bukan hanya
+                    menghasilkan lulusan yang terampil dan siap kerja, tetapi juga berkarakter.
+                </p>
+                <div class="flex items-center gap-4">
+                    <div class="w-6 h-6 bg-[#0B4ED9] clip-triangle-left">
+                    </div>
+                    <span class="text-[#0B4ED9] font-extrabold text-5xl leading-none select-none">
+                        2
+                    </span>
+                    <div>
+                        <p class="font-bold text-xl text-[#1E2A47] leading-tight">
+                            Kompetisi Keahlian
+                        </p>
+                    </div>
+                    <div class="flex flex-col gap-4">
+                        <div class="bg-red-600 text-white text-center py-4 px-6 rounded shadow-lg font-semibold">
+                            Rekayasa Perangkat Lunak
+                        </div>
+                        <div class="bg-green-600 text-white text-center py-4 px-6 rounded shadow-lg font-semibold">
+                            Otomatisasi dan Tata Kelola Perkantoran
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Kompetensi Keahlian -->
+    <section class="relative py-16">
+        <div class="container mx-auto px-4 relative z-10">
+            <h2 class="text-3xl font-semibold mb-12 text-center">
+                <span class="bg-blue-500 text-white px-6 py-2 rounded">
+                    Kompetensi Keahlian
+                </span>
+            </h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2">
+
+                <!-- PPLG -->
+                <div
+                    class="p-10 md:p-12 rounded-l-lg shadow hover:shadow-xl transition duration-300 bg-red-600 text-white flex flex-col justify-center">
+                    <h3 class="text-3xl font-bold mb-4">Rekayasa Perangkat Lunak</h3>
+                    <p class="text-lg leading-relaxed">
+                        Kompetensi ini berfokus pada pengembangan aplikasi, permainan (game), dan perangkat lunak
+                        berbasis desktop, web, serta mobile.
+                        Siswa akan mempelajari pemrograman, desain UI/UX, pengelolaan basis data, hingga keamanan
+                        sistem.
+                        Dilengkapi dengan laboratorium komputer modern dan bimbingan instruktur berpengalaman, lulusan
+                        siap terjun di dunia kerja
+                        maupun berwirausaha di bidang teknologi.
+                    </p>
+                </div>
+
+                <!-- OTKP -->
+                <div
+                    class="p-10 md:p-12 rounded-r-lg shadow hover:shadow-xl transition duration-300 bg-green-600 text-white flex flex-col justify-center">
+                    <h3 class="text-3xl font-bold mb-4">Otomatisasi & Tata Kelola Perkantoran</h3>
+                    <p class="text-lg leading-relaxed">
+                        Kompetensi ini mengajarkan keterampilan mengelola administrasi dan pelayanan perkantoran modern
+                        dengan dukungan teknologi.
+                        Siswa akan mempelajari komunikasi bisnis, pengarsipan digital, penggunaan aplikasi perkantoran,
+                        dan manajemen waktu secara efektif.
+                        Lulusan diharapkan mampu bekerja di berbagai instansi atau membangun usaha di bidang jasa
+                        administrasi profesional.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Kegiatan Sekolah -->
+    <section class="bg-white py-16">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-semibold mb-8 text-center">Kegiatan Sekolah</h2>
+
+            <!-- Grid Artikel -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="bg-gray-50 rounded-lg shadow hover:shadow-lg overflow-hidden transition duration-300">
+                    <img src="assets/photos/kegiatan1.png" alt="Kegiatan 1" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Mabit Siswa SMK Al Hafidz dalam Rangka Hari Guru - SMK Al
+                            Hafidz Leuwiliang</h3>
+                        <p class="text-gray-600 text-sm mb-4">
+                            SMK Al Hafidz menyelenggarakan kegiatan Malam Bina Iman dan Takwa (Mabit) untuk memperingati
+                            Hari Guru.
+                        </p>
+                        <p class="text-gray-500 text-xs">Tanggal: 5 Agustus 2025</p>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-gray-50 rounded-lg shadow hover:shadow-lg overflow-hidden transition duration-300">
+                    <img src="assets/photos/kegiatan2.png" alt="Kegiatan 2" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">
+                            Outdoor Learning Kelas XI SMK Al Hafidz Leuwiliang - SMK Al Hafidz Leuwiliang</h3>
+                        <p class="text-gray-600 text-sm mb-4">
+                            SMK Al Hafidz Leuwiliang mengadakan kegiatan outdoor learning dengan tujuan ke Museum
+                            Kepresidenan Republik Indonesia (Balai Kirti) Bogor dan The Jungle.
+                        </p>
+                        <p class="text-gray-500 text-xs">Tanggal: 12 Agustus 2025</p>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-gray-50 rounded-lg shadow hover:shadow-lg overflow-hidden transition duration-300">
+                    <img src="assets/photos/kegiatan3.png" alt="Kegiatan 3" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Keikutsertaan Siswi SMK Al-Hafidz dengan program IBM Library
+                            News Goes to School di SMPN 1 Jasinga - SMK Al Hafidz Leuwiliang</h3>
+                        <p class="text-gray-600 text-sm mb-4">
+                            Sebagai bagian dari Rencana Tindak Lanjut (RTL) dari pelatihan jurnalistik antara Institut
+                            Bisnis Muhammadiyah Bekasi (IBMB) News terhadap SMK Al hafidz Leuwiliang</p>
+                        <p class="text-gray-500 text-xs">Tanggal: 15 Agustus 2025</p>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="bg-gray-50 rounded-lg shadow hover:shadow-lg overflow-hidden transition duration-300">
+                    <img src="assets/photos/kegiatan4.png" alt="Kegiatan 4" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">
+                            Gelaran AFT 2022 SMK Al Hafidz Leuwiliang - SMK Al Hafidz Leuwiliang</h3>
+                        <p class="text-gray-600 text-sm mb-4">
+                            Al Hafidz Futsal Turnamen kini kembali hadir sebagai wadah untuk para atlet muda yang siap
+                            berkompetisi untuk menjadi yang terbaik.
+                        </p>
+                        <p class="text-gray-500 text-xs">Tanggal: 20 Agustus 2025</p>
+                    </div>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="bg-gray-50 rounded-lg shadow hover:shadow-lg overflow-hidden transition duration-300">
+                    <img src="assets/photos/kegiatan5.png" alt="Kegiatan 5" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Seminar dan Pelantikan IT Club</h3>
+                        <p class="text-gray-600 text-sm mb-4">
+                            Seminar Islamic Technology Active Community (ITAC) membuka cakrawala baru bagi generasi muda
+                            yang haus akan ilmu.
+                        </p>
+                        <p class="text-gray-500 text-xs">Tanggal: 25 Agustus 2025</p>
+                    </div>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="bg-gray-50 rounded-lg shadow hover:shadow-lg overflow-hidden transition duration-300">
+                    <img src="assets/photos/kegiatan6.png" alt="Kegiatan 6" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">
+                            Peringatan Bulan Bahasa di SMK Al Hafidz: Meningkatkan Kreativitas dan Semangat Berbahasa -
+                            SMK Al Hafidz Leuwiliang</h3>
+                        <p class="text-gray-600 text-sm mb-4">
+                            SMK Al Hafidz merayakan Bulan Bahasa dengan penuh semangat dan kreativitas.
+                        </p>
+                        <p class="text-gray-500 text-xs">Tanggal: 30 Agustus 2025</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tombol Lihat Selengkapnya -->
+            <div class="text-center mt-10">
+                <a href="#"
+                    class="bg-blue-600 text-white px-6 py-3 rounded-lg shadow hover:bg-blue-700 transition duration-300">
+                    Lihat Selengkapnya
+                </a>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Footer -->
+    <footer class="bg-gradient-to-r from-blue-700 to-blue-900 text-white">
+        <div class="container mx-auto px-6 py-12 grid grid-cols-1 md:grid-cols-3 gap-8">
+
+            <!-- Tentang -->
+            <div>
+                <h3 class="text-2xl font-bold mb-4">SMK Al Hafidz Leuwiliang</h3>
+                <p class="text-blue-100 leading-relaxed">
+                    Sekolah kejuruan unggulan yang berkomitmen mencetak generasi berkarakter, kreatif, inovatif, dan
+                    siap bersaing di era digital.
+                </p>
+            </div>
+
+            <!-- Navigasi -->
+            <div>
+                <h4 class="text-lg font-semibold mb-4">Navigasi</h4>
+                <ul class="space-y-2">
+                    <li><a href="#beranda" class="hover:text-yellow-300 transition">Beranda</a></li>
+                    <li><a href="#tentang" class="hover:text-yellow-300 transition">Tentang Kami</a></li>
+                    <li><a href="#kompetensi" class="hover:text-yellow-300 transition">Kompetensi Keahlian</a></li>
+                    <li><a href="#kegiatan" class="hover:text-yellow-300 transition">Kegiatan</a></li>
+                    <li><a href="#kontak" class="hover:text-yellow-300 transition">Kontak</a></li>
+                </ul>
+            </div>
+
+            <!-- Kontak -->
+            <div>
+                <h4 class="text-lg font-semibold mb-4">Kontak</h4>
+                <p class="text-blue-100">Jl. Moh Noh Noor Km 8 Kp. Hegarsari, Karyasari, Leuwiliang, Bogor Regency, West
+                    Java 16640</p>
+                <p class="text-blue-100">Email: smkalhafidz@gmail.com</p>
+                <p class="text-blue-100 mb-4">Telepon: +62 1234-5678</p>
+
+                <!-- Social Media -->
+                <div class="flex space-x-4">
+                    <a href="#" class="hover:text-yellow-300 transition" aria-label="Facebook">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 fill-current" viewBox="0 0 24 24">
+                            <path
+                                d="M22.675 0h-21.35C.593 0 0 .593 0 1.325v21.351C0 23.407.593 24 1.325 24h11.495v-9.294H9.692V11.41h3.128V8.712c0-3.1 1.894-4.788 4.66-4.788 1.325 0 2.463.099 2.795.143v3.24h-1.918c-1.506 0-1.799.716-1.799 1.768v2.317h3.594l-.468 3.296h-3.126V24h6.127C23.407 24 24 23.407 24 22.675V1.325C24 .593 23.407 0 22.675 0z" />
+                        </svg>
+                    </a>
+                    <a href="#" class="hover:text-yellow-300 transition" aria-label="Instagram">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 fill-current" viewBox="0 0 24 24">
+                            <path
+                                d="M12 2.163c3.204 0 3.584.012 4.85.07 1.206.056 1.97.246 2.427.413.54.198.928.436 1.337.846.41.409.648.797.846 1.337.167.457.357 1.221.413 2.427.058 1.266.07 1.646.07 4.85s-.012 3.584-.07 4.85c-.056 1.206-.246 1.97-.413 2.427-.198.54-.436.928-.846 1.337-.409.41-.797.648-1.337.846-.457.167-1.221.357-2.427.413-1.266.058-1.646.07-4.85.07s-3.584-.012-4.85-.07c-1.206-.056-1.97-.246-2.427-.413-.54-.198-.928-.436-1.337-.846-.41-.409-.648-.797-.846-1.337-.167-.457-.357-1.221-.413-2.427C2.175 15.747 2.163 15.367 2.163 12s.012-3.584.07-4.85c.056-1.206.246-1.97.413-2.427.198-.54.436-.928.846-1.337.409-.41.797-.648 1.337-.846.457-.167 1.221-.357 2.427-.413C8.416 2.175 8.796 2.163 12 2.163m0-2.163C8.741 0 8.332.013 7.052.072 5.773.13 4.743.313 3.905.635 3.022.974 2.295 1.52 1.52 2.295.745 3.07.198 3.797-.14 4.68-.463 5.518-.646 6.548-.704 7.828-.763 9.108-.776 9.518-.776 12s.013 2.892.072 4.172c.058 1.28.241 2.31.564 3.148.338.883.885 1.61 1.66 2.385.775.775 1.502 1.322 2.385 1.66.838.323 1.868.506 3.148.564 1.28.059 1.689.072 4.172.072s2.892-.013 4.172-.072c1.28-.058 2.31-.241 3.148-.564.883-.338 1.61-.885 2.385-1.66.775-.775 1.322-1.502 1.66-2.385.323-.838.506-1.868.564-3.148.059-1.28.072-1.689.072-4.172s-.013-2.892-.072-4.172c-.058-1.28-.241-2.31-.564-3.148-.338-.883-.885-1.61-1.66-2.385C20.23.885 19.503.338 18.62 0c-.838-.323-1.868-.506-3.148-.564C14.892.013 14.483 0 12 0z" />
+                            <path
+                                d="M12 5.838A6.162 6.162 0 0 0 5.838 12 6.162 6.162 0 0 0 12 18.162 6.162 6.162 0 0 0 18.162 12 6.162 6.162 0 0 0 12 5.838m0 10.162A4 4 0 1 1 16 12a4 4 0 0 1-4 4z" />
+                            <circle cx="18.406" cy="5.594" r="1.44" />
+                        </svg>
+                    </a>
+                    <a href="#" class="hover:text-yellow-300 transition" aria-label="Twitter">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 fill-current" viewBox="0 0 24 24">
+                            <path
+                                d="M24 4.556c-.883.392-1.832.656-2.828.775a4.932 4.932 0 0 0 2.165-2.724c-.951.555-2.005.96-3.127 1.184a4.916 4.916 0 0 0-8.379 4.482A13.94 13.94 0 0 1 1.671 3.149 4.917 4.917 0 0 0 3.195 9.723a4.903 4.903 0 0 1-2.229-.616c-.054 2.28 1.581 4.415 3.949 4.89a4.935 4.935 0 0 1-2.224.084 4.918 4.918 0 0 0 4.6 3.417A9.867 9.867 0 0 1 0 21.54a13.94 13.94 0 0 0 7.548 2.212c9.057 0 14.01-7.512 14.01-14.01 0-.213-.004-.425-.014-.636A10.025 10.025 0 0 0 24 4.556z" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Copyright -->
+        <div class="bg-blue-950 text-center py-4 text-blue-200 text-sm">
+            &copy; 2025 SMK Al Hafidz Leuwiliang . All rights reserved.
+        </div>
+    </footer>
+
+
+    <!-- Script Toggle -->
+    <script>
+        const menuToggle = document.getElementById('menu-toggle');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const iconOpen = document.getElementById('icon-open');
+        const iconClose = document.getElementById('icon-close');
+
+        menuToggle.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            iconOpen.classList.toggle('hidden');
+            iconClose.classList.toggle('hidden');
+        });
+    </script>
+
+
+</body>
+
+</html>
